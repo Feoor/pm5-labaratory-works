@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой портфолио</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">MyPortfolio</h1>
+                <ul class="nav-links">
+                    <li><a href="#about">О мне</a></li>
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="hero">
+            <div class="container">
+                <h2>Привет! Я разработчик</h2>
+                <p>Создаю современные веб-приложения и сайты</p>
+                <audio controls src="assets/pogonya.mp3" style="margin-top: 1rem"></audio>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Мои проекты</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>Проект 1</h3>
+                        <p>Описание первого проекта</p>
+                        <img src="assets/meme.jpeg" alt="Проект 1" style="width: 100%;">
+                    </div>
+                    <div class="project-card">
+                        <h3>Проект 2</h3>
+                        <p>Описание второго проекта</p>
+                        <img src="assets/meme2.jpeg" alt="Проект 2" style="width: 100%;">
+                    </div>
+                    <div class="project-card">
+                        <h3>Проект 3</h3>
+                        <p>Описание третьего проекта</p>
+                        <img src="assets/meme3.jpeg" alt="Проект 3" style="width: 100%;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Связаться со мной</h2>
+                <form class="contact-form">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваша почта" required>
+                    <textarea placeholder="Сообщение" rows="5" required></textarea>
+                    <button type="submit">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MyPortfolio. Все права защищены.</p>
+    </footer>
+</body>
+</html>
